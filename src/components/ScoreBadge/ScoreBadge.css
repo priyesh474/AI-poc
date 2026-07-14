@@ -1,0 +1,25 @@
+.score-badge {
+  width: 34px;
+  height: 34px;
+  border-radius: 99px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 700;
+  border: 2px solid var(--color-text-faint);
+  color: var(--color-text-faint);
+}
+
+.score-badge--teal {
+  border-color: var(--color-teal);
+  color: var(--color-teal);
+}
+.score-badge--amber {
+  border-color: var(--color-amber);
+  color: var(--color-amber);
+}
+.score-badge--coral {
+  border-color: var(--color-coral);
+  color: var(--color-coral);
+}

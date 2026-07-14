@@ -1,0 +1,18 @@
+.app {
+  min-height: 100%;
+  padding: 28px 20px 60px;
+}
+
+.app__grid {
+  max-width: 1180px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: 18px;
+}
+
+@media (max-width: 860px) {
+  .app__grid {
+    grid-template-columns: 1fr;
+  }
+}

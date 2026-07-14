@@ -1,0 +1,33 @@
+.severity-filter {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.severity-filter__chip {
+  border: 1px solid var(--color-border);
+  background: transparent;
+  color: var(--color-text-muted);
+  border-radius: 99px;
+  padding: 5px 11px;
+  font-size: 12px;
+  cursor: pointer;
+  text-transform: capitalize;
+  font-weight: 500;
+}
+
+.severity-filter__chip--amber.is-active {
+  border-color: var(--color-amber);
+  background: var(--color-amber-soft);
+  color: var(--color-amber);
+}
+.severity-filter__chip--coral.is-active {
+  border-color: var(--color-coral);
+  background: var(--color-coral-soft);
+  color: var(--color-coral);
+}
+.severity-filter__chip--teal.is-active {
+  border-color: var(--color-teal);
+  background: var(--color-teal-soft);
+  color: var(--color-teal);
+}

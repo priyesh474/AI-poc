@@ -1,0 +1,104 @@
+.issue-card {
+  width: 100%;
+  text-align: left;
+  background: var(--color-surface-raised);
+  border: 1px solid var(--color-border-soft);
+  border-radius: 10px;
+  padding: 12px 13px;
+  cursor: pointer;
+  transition: transform 0.15s ease;
+  animation: pop-in 0.35s ease both;
+}
+
+.issue-card:hover {
+  transform: translateY(-2px);
+}
+
+.issue-card--coral { border-left: 3px solid var(--color-coral); }
+.issue-card--amber { border-left: 3px solid var(--color-amber); }
+.issue-card--teal { border-left: 3px solid var(--color-teal); }
+
+.issue-card__row {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.issue-card__icon {
+  width: 26px;
+  height: 26px;
+  border-radius: 7px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+.issue-card__icon--coral { background: var(--color-coral-soft); color: var(--color-coral); }
+.issue-card__icon--amber { background: var(--color-amber-soft); color: var(--color-amber); }
+.issue-card__icon--teal { background: var(--color-teal-soft); color: var(--color-teal); }
+
+.issue-card__body {
+  flex: 1;
+  min-width: 0;
+}
+
+.issue-card__heading {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.issue-card__title {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.issue-card__line {
+  font-size: 11px;
+  color: var(--color-text-faint);
+  font-family: var(--font-mono);
+  background: var(--color-bg);
+  border: 1px solid var(--color-border-soft);
+  border-radius: 5px;
+  padding: 1px 6px;
+}
+
+.issue-card__description {
+  font-size: 12.5px;
+  color: var(--color-text-muted);
+  margin-top: 4px;
+  line-height: 1.5;
+}
+
+.issue-card__suggestion {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px dashed var(--color-border-soft);
+  font-size: 12.5px;
+  color: var(--color-text);
+  line-height: 1.55;
+}
+
+.issue-card__suggestion-label {
+  font-weight: 600;
+  margin-bottom: 4px;
+  font-size: 11.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+.issue-card__suggestion-label--coral { color: var(--color-coral); }
+.issue-card__suggestion-label--amber { color: var(--color-amber); }
+.issue-card__suggestion-label--teal { color: var(--color-teal); }
+
+.issue-card__chevron {
+  color: var(--color-text-faint);
+  transition: transform 0.15s ease;
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+.issue-card__chevron.is-open {
+  transform: rotate(90deg);
+}
